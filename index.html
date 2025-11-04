@@ -3,9 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Library</title>
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+    <div class="container">
+        <table class="library">
+            <tr class="header">
+                <th class="header-col">Title</th>
+                <th class="header-col">Read</th>
+            </tr>
+        </table>
+        <button class="new">New Book</button>
+    </div>
+     <form action="/index.html" method="get" hidden>
+        <label for="title">Title</label><br>
+        <input type="text" id="title" name="title"><br>
+        <label for="author">Author</label><br>
+        <input type="text" id="author" name="author"><br>
+        <label for="pages">Pages Read</label><br>
+        <input type="number" id="pages" name="pages"><br>
+        <label for="read">Have Read?</label><br>
+        <select name="read" id="read">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select><br>
+        <button type="submit">Submit</button>
+    </form>
     <script src="./main.js"></script>
 </body>
 </html>
